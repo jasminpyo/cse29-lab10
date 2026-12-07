@@ -7,4 +7,4 @@ Facts About `Jasmin Pyo`
 * Junior (First Year Transfer)
 * Computer Science Major
 * Sixth College
-![UCSD Geisel Library]()
+![UCSD Geisel Library](./images/geisel.jpg)
